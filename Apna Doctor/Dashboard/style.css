@@ -1,0 +1,390 @@
+:root {
+  --teal-dark: #0f7a76;
+  /* topbar / strong teal */
+  --teal: #1aa99b;
+  /* sidebar mid */
+  --teal-light: #63c9bd;
+  /* sidebar lighter */
+  --accent: #bfe96a;
+  /* lime highlight (active) */
+  --bg: #eef6f6;
+  /* page background */
+  --card-bg: #ffffff;
+  --muted: #6b7a84;
+  --shadow: 0 10px 18px rgba(10, 20, 30, 0.06);
+  --radius: 12px;
+  --font: 'Poppins', sans-serif;
+}
+
+
+
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: #0f2b3a
+}
+
+.app {
+  display: flex;
+  max-width: 100%;
+  margin: 2px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(10, 20, 30, 0.08);
+  background: linear-gradient(#f7fbfb, #eef6f6)
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 230px;
+  background: linear-gradient(180deg, var(--teal) 0%, var(--teal-light) 100%);
+  padding: 22px 18px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 14px
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600
+}
+
+.brand .brand-bold {
+  font-weight: 700
+}
+
+.brand .tag {
+  font-size: 12px;
+  opacity: 0.95;
+  margin-top: 6px
+}
+
+.nav {
+  margin-top: 6px;
+  flex: 1
+}
+
+.nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  color: #073233;
+  font-weight: 600
+}
+
+.nav-item .icon {
+  width: 28px;
+  height: 28;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.08)
+}
+
+.nav-item.active {
+  background: var(--accent);
+  color: #04342f;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15)
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 18px 28px;
+  min-height: 560px
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+  margin-top: -17px;
+  
+  /* border: 2px solid red; */
+  background-color: var(--teal-dark);
+
+}
+
+.search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.search-wrap input {
+  padding: 10px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(10, 20, 30, 0.06);
+  width: 220px
+}
+
+.search-wrap button {
+  background: var(--bg);
+  color: #fff;
+  border: none;
+  padding: 9px 10px;
+  border-radius: 10px;
+  margin-right: 30px;
+  cursor: pointer
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff
+}
+
+/* Greeting */
+.greet {
+  font-size: 22px;
+  color: #102634;
+  margin: 10px 0 18px 0;
+  font-weight: 700
+}
+
+/* Cards grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 18px;
+  margin-bottom: 24px
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: space-between
+}
+
+.card.large {
+/* grid-column: span 2;   2 columns space lega */
+   grid-row: span 2;      /* vertically bhi thoda bada */
+  min-height: 240px;     /* bada card ke liye */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+ /* grid-column: span 1;
+  min-height: 180px;
+  display: flex;
+  align-items: flex-start */
+}
+
+
+
+.card-icon {
+  font-size: 34px;
+  background: rgba(10, 40, 40, 0.02);
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+.large-card{
+  font-size: 80px;
+  width: 64px;
+  height: 94px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #0f3b43
+}
+
+.card-desc {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 6px 0 12px
+}
+
+/* Buttons */
+.btn {
+  padding: 9px 12px;
+  border-radius: 22px;
+  border: none;
+  background: #f2f5f6;
+  cursor: pointer;
+  font-weight: 600
+}
+
+.btn:hover {
+  transform: translateY(-2px)
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #05342b;
+  border: none;
+  box-shadow: 0 6px 12px rgba(11, 60, 57, 0.10)
+}
+
+/* Tips */
+.tips-title {
+  margin: 6px 0 12px;
+  color: #2b4750;
+  font-weight: 700
+}
+
+.tips-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+.tip {
+  background: var(--card-bg);
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  font-weight: 600;
+  color: #154949
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 13px
+}
+
+/* Forms & pages */
+.hidden {
+  display: none
+}
+
+.form-card {
+  max-width: 720px;
+  padding: 22px
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px
+}
+
+.form label {
+  font-weight: 600;
+  font-size: 13px
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="password"],
+.form input[type="number"],
+.form input[type="search"] {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(10, 20, 20, 0.06)
+}
+
+.symptoms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px
+}
+
+.result {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9fffb;
+  border: 1px solid rgba(11, 90, 68, 0.04)
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 30, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60
+}
+
+.modal {
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(10, 20, 30, 0.2);
+  min-width: 280px
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 12px
+}
+
+/* Responsive */
+@media (max-width:980px) {
+  .app {
+    max-width: 920px;
+    margin: 18px
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr)
+  }
+
+  .sidebar {
+    display: none
+  }
+
+  .main {
+    padding: 18px
+  }
+}
+
+@media (max-width:560px) {
+  .cards-grid {
+    grid-template-columns: 1fr
+  }
+
+  .symptoms-grid {
+    grid-template-columns: repeat(2, 1fr)
+  }
+
+  .search-wrap input {
+    width: 120px
+  }
+}

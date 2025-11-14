@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Common Cold",
+    "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "congestion"],
+    "homeRemedies": [
+      "Drink warm fluids like soup or tea",
+      "Gargle with salt water",
+      "Take steam inhalation to relieve congestion"
+    ]
+  },
+  {
+    "name": "Fever",
+    "symptoms": ["high temperature", "body ache", "chills", "weakness", "headache"],
+    "homeRemedies": [
+      "Stay hydrated with water or juices",
+      "Take rest and avoid heavy activity",
+      "Use a cold compress to reduce temperature"
+    ]
+  },
+  {
+    "name": "Headache",
+    "symptoms": ["pain in head", "nausea", "sensitivity to light", "stress", "fatigue"],
+    "homeRemedies": [
+      "Drink plenty of water",
+      "Apply a cold or warm compress on your forehead",
+      "Take rest in a quiet, dark room"
+    ]
+  },
+  {
+    "name": "Stomach Pain",
+    "symptoms": ["abdominal pain", "bloating", "nausea", "vomiting", "gas"],
+    "homeRemedies": [
+      "Drink warm water with lemon",
+      "Eat light food like khichdi or soup",
+      "Avoid spicy and oily foods"
+    ]
+  },
+  {
+    "name": "Cough",
+    "symptoms": ["dry cough", "sore throat", "phlegm", "irritation", "breathlessness"],
+    "homeRemedies": [
+      "Drink honey with warm water",
+      "Inhale steam with eucalyptus oil",
+      "Avoid cold drinks"
+    ]
+  },
+  {
+    "name": "Loose Motion",
+    "symptoms": ["frequent stools", "stomach cramps", "dehydration", "weakness"],
+    "homeRemedies": [
+      "Drink ORS or coconut water",
+      "Eat boiled rice and banana",
+      "Avoid milk and spicy food"
+    ]
+  },
+  {
+    "name": "Constipation",
+    "symptoms": ["hard stool", "less bowel movement", "bloating", "abdominal discomfort"],
+    "homeRemedies": [
+      "Eat fiber-rich foods like fruits and oats",
+      "Drink warm water in the morning",
+      "Exercise regularly"
+    ]
+  },
+  {
+    "name": "Acidity",
+    "symptoms": ["burning sensation", "heartburn", "sour belching", "nausea"],
+    "homeRemedies": [
+      "Drink cold milk or coconut water",
+      "Avoid spicy and oily foods",
+      "Eat small meals frequently"
+    ]
+  },
+  {
+    "name": "Toothache",
+    "symptoms": ["tooth pain", "swelling", "sensitivity to hot or cold", "jaw pain"],
+    "homeRemedies": [
+      "Rinse mouth with warm salt water",
+      "Apply clove oil on the affected area",
+      "Avoid very cold or hot foods"
+    ]
+  },
+  {
+    "name": "Sore Throat",
+    "symptoms": ["throat pain", "difficulty swallowing", "hoarseness", "dry throat"],
+    "homeRemedies": [
+      "Gargle with salt water",
+      "Drink warm honey-lemon water",
+      "Avoid cold drinks"
+    ]
+  },
+  {
+    "name": "Back Pain",
+    "symptoms": ["lower back pain", "stiffness", "pain while bending", "spasms"],
+    "homeRemedies": [
+      "Apply warm compress on the back",
+      "Do light stretching exercises",
+      "Maintain correct posture while sitting"
+    ]
+  },
+  {
+    "name": "Eye Infection",
+    "symptoms": ["red eyes", "itching", "watering", "swelling", "pain"],
+    "homeRemedies": [
+      "Clean eyes with cold water",
+      "Use a clean cotton cloth for wiping",
+      "Avoid touching or rubbing eyes"
+    ]
+  },
+  {
+    "name": "Allergy",
+    "symptoms": ["sneezing", "itchy eyes", "rash", "runny nose", "cough"],
+    "homeRemedies": [
+      "Avoid exposure to allergens",
+      "Take steam to clear nasal passages",
+      "Use saline drops if needed"
+    ]
+  },
+  {
+    "name": "Migraine",
+    "symptoms": ["severe headache", "vomiting", "light sensitivity", "nausea"],
+    "homeRemedies": [
+      "Rest in a dark, quiet room",
+      "Apply cold compress on forehead",
+      "Avoid loud noises and bright lights"
+    ]
+  },
+  {
+    "name": "Skin Rash",
+    "symptoms": ["redness", "itching", "swelling", "burning sensation"],
+    "homeRemedies": [
+      "Apply aloe vera gel",
+      "Keep the area clean and dry",
+      "Avoid scratching"
+    ]
+  },
+  {
+    "name": "Anemia",
+    "symptoms": ["fatigue", "pale skin", "dizziness", "shortness of breath"],
+    "homeRemedies": [
+      "Eat iron-rich foods like spinach and jaggery",
+      "Drink beetroot juice",
+      "Include vitamin C for better iron absorption"
+    ]
+  },
+  {
+    "name": "Asthma",
+    "symptoms": ["breathlessness", "coughing", "wheezing", "chest tightness"],
+    "homeRemedies": [
+      "Practice breathing exercises",
+      "Avoid dust and smoke",
+      "Drink ginger and honey tea"
+    ]
+  },
+  {
+    "name": "Diabetes",
+    "symptoms": ["frequent urination", "excessive thirst", "fatigue", "blurred vision"],
+    "homeRemedies": [
+      "Eat high-fiber foods",
+      "Avoid sugary foods and drinks",
+      "Exercise daily"
+    ]
+  },
+  {
+    "name": "High Blood Pressure",
+    "symptoms": ["headache", "dizziness", "chest pain", "fatigue"],
+    "homeRemedies": [
+      "Reduce salt intake",
+      "Exercise regularly",
+      "Avoid stress"
+    ]
+  },
+  {
+    "name": "Low Blood Pressure",
+    "symptoms": ["dizziness", "fainting", "blurred vision", "weakness"],
+    "homeRemedies": [
+      "Drink fluids and eat salty foods",
+      "Avoid standing up suddenly",
+      "Drink coffee or tea occasionally"
+    ]
+  }
+]

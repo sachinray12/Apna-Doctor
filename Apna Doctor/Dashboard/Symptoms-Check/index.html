@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apna Doctor — Symptom Checker (Offline)</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- <div class="app"> -->
+    <!-- Sidebar -->
+    <!-- <aside class="sidebar">
+      <div class="brand">
+        <h1><span class="brand-bold">Apna</span> Doctor</h1>
+        <p class="tag">Symptom Checker (Offline)</p>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li class="nav-item active">🏠 Dashboard</li>
+          <li class="nav-item">🩺 Symptom Checker</li>
+          <li class="nav-item">📁 My Records</li>
+        </ul>
+      </nav>
+    </aside> -->
+
+    <!-- Main content -->
+    <!-- <main class="main">
+      <header class="topbar">
+        <div class="title-left">
+          <h2>Apna Doctor – Symptom Checker</h2>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="search" placeholder="Search..." />
+        </div>
+        <div class="profile">
+          <img src="https://via.placeholder.com/38" alt="avatar" class="avatar" />
+        </div>
+      </header> -->
+
+       <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h1><span class="brand-bold">Apna</span> Doctor</h1>
+        <p class="tag">Smart Health Assistant</p>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li class="nav-item active" data-view="dashboard"><span class="icon">🏠</span> Dashboard</li>
+          <li class="nav-item" data-view="login"><span class="icon">🔐</span> Login</li>
+          <li class="nav-item" data-view="symptom"><span class="icon">🩺</span> Symptom Check</li>
+          <li class="nav-item" data-view="records"><span class="icon">📁</span> My Records</li>
+          <li class="nav-item" data-view="locator"><span class="icon">📍</span> Hospital Locator</li>
+          <li class="nav-item" data-view="profile"><span class="icon">👤</span> Profile</li>
+          <li class="nav-item" data-view="medicine"><span class="icon">💊</span> Medicine Allotted</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="profile">
+          <img src="/Assets/logo.jpeg " class="avatar"/>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="search" placeholder="Search..." />
+          <button id="searchBtn" aria-label="Search">🔍</button>
+        </div>
+      </header>
+
+
+       <!-- <!-- <section class="view hidden" id="symptomView">
+        <div class="card form-card">
+          <h3>Symptom Checker</h3>
+          <form id="symptomForm" class="form">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required />
+
+            <label for="age">Age</label>
+            <input id="age" type="number" placeholder="Age" required min="0" max="120" /> ---  -->
+
+
+      <section class="view" id="symptomView">
+        <h2 class="greet">Symptom Input</h2>
+
+        <div class="symptom-input card form-card">
+          <input id="symptomInput" type="text" placeholder="Type symptoms separated by comma (e.g., fever, cough)" />
+          <div class="symptom-buttons" id="quickSymptoms">
+            <!-- quick buttons inserted by JS -->
+          </div>
+          <button id="analyzeBtn" class="btn-primary btn">Analyze Symptoms</button>
+        </div>
+
+        <!-- Result Section -->
+        <div id="resultsContainer" class="results-section card hidden">
+          <!-- populated by JS -->
+        </div>
+
+        <!-- Remedies Section (separate from results) -->
+        <div id="remediesContainer" class="remedies-section card hidden">
+          <h3>Home Remedies & Tips</h3>
+          <div id="remedyGrid" class="remedy-grid">
+            <!-- populated by JS -->
+          </div>
+        </div>
+
+        <footer class="app-footer">Apna Doctor - Disease Detector & Health Assistant | Designed for Web</footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
